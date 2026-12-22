@@ -4,7 +4,7 @@
 
 People paste customer chats, CVs and support tickets into ChatGPT without thinking about the phone numbers and ID cards inside. This tool takes those out first, and can put them back into the answer afterwards. It runs on your machine and has no dependencies.
 
-Most redaction libraries are built around US formats. This one also knows the ones I see every day in Pakistan: CNIC, 03xx and +92 mobile numbers, landlines like 051-2345678, PK IBANs and addresses like "House 12, Street 4, Sector F-10".
+Most redaction libraries are built around US formats. This one also knows the ones used every day in Pakistan: CNIC, 03xx and +92 mobile numbers, landlines like 051-2345678, PK IBANs and addresses like "House 12, Street 4, Sector F-10".
 
 ```
 $ cat demo.txt
@@ -87,7 +87,7 @@ kind       precision  recall  count
 ALL             0.97    1.00     31
 ```
 
-Be careful with that number. The set is small and I wrote the rules while looking at it, so real text will score lower, mostly for names and addresses. The one known mistake is `Version 1.2.3.4`, which looks exactly like an IP address.
+Be careful with that number. The set is small and the rules were written while looking at it, so real text will score lower, mostly for names and addresses. The one known mistake is `Version 1.2.3.4`, which looks exactly like an IP address.
 
 ## Limitations
 
