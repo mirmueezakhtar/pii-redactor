@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pii-redactor"
+version = "1.0.0"
+description = "Finds and redacts personal data before text is sent to an LLM, with Pakistani formats"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Mir Mueez Akhtar" }]
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["pii", "privacy", "redaction", "llm", "cnic"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+pii-redactor = "pii_redactor.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/mirmueezakhtar/pii-redactor"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"*" = ["*.json", "*.txt", "*.tsv", "*.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
