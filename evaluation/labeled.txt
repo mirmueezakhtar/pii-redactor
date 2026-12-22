@@ -1,0 +1,46 @@
+# One example per line. Personal data is marked as {{KIND|value}}. All values are made up.
+Hi, my name is {{NAME|Ahmed Raza}} and my number is {{PHONE|0300-1234567}}.
+Please send the slip to {{EMAIL|ayesha.khan@example.com}} before Friday.
+CNIC: {{CNIC|35202-1234567-1}}, account title: {{NAME|Bilal Hussain}}
+Transfer the fee to {{IBAN|PK36SCBL0000001123456702}} and share the screenshot.
+Call me on {{PHONE|+92 321 5556677}} or {{PHONE|051-2345678}} after 5.
+My card {{CARD|4111 1111 1111 1111}} was charged twice.
+Customer: {{NAME|Fatima Noor}}, {{ADDRESS|House 12, Street 4, Sector F-10, Islamabad}}
+Failed login from {{IP|203.0.113.77}} for user admin
+Use this key: {{API_KEY|sk-proj-abcdefghijklmnopqrstuvwx1234}}
+password is {{PASSWORD|Karachi@2024}} please change it later
+Dr. {{NAME|Imran Siddiqui}} will see you on Monday.
+DOB: {{DOB|14/08/2001}}, blood group O+
+Regards, {{NAME|Hina Tariq}}
+Reach our office at {{PHONE|(415) 555-0132}} or {{EMAIL|help@shop.example.org}}
+WhatsApp {{PHONE|923451234567}} for price
+Patient: {{NAME|Zainab Ali}}, date of birth {{DOB|3 March 1990}}
+Ship it to {{ADDRESS|221 Baker Street}} please
+Old card {{CARD|5500-0000-0000-0004}} is blocked
+Dear {{NAME|Usman}}, your parcel is late.
+{{EMAIL|m.saad+test@uni.edu.pk}} asked for the notes
+UK office: {{PHONE|+44 20 7946 0958}}
+IBAN {{IBAN|GB82 WEST 1234 5698 7654 32}} belongs to the supplier
+I am {{NAME|Sana Mir}} from BS CS
+Saad Ahmed did not reply yet
+My mother lives in Lahore near the canal
+Meeting with {{NAME|Khadija Bibi}} was moved, my name is {{NAME|Khadija Bibi}}
+# lines without personal data
+Order 1234567890123 is ready for pickup
+The meeting is on 12-10-2026 at 10:30
+Version 1.2.3.4 fixes the login page
+The server listens on 127.0.0.1:8080
+Dear Sir, I am writing to ask about admission
+I am Pakistani and I study in Haripur
+Invoice total is 45,000 for 300 units
+ISBN 978-3-16-148410-0 is out of print
+Tracking number 9400 1000 0000 0000 0000 00
+Python 3.13 was released in October
+Room 204, second floor, near the lab
+We scored 03 out of 10 in the quiz
+Reset your password from the settings page
+The course code is CS-3042 with 3 credit hours
+Dear Customer, your bill of 3200 is due
+The population grew from 1998 to 2017 by 57 percent
+GET /index.html 200 in 0.031 seconds
+Set the timeout to 86400 seconds
