@@ -28,7 +28,7 @@ pip install git+https://github.com/mirmueezakhtar/pii-redactor
 |---|---|---|
 | `mask` | `[EMAIL]` | you never need the value again |
 | `token` | `[EMAIL_1]` | you want to restore the LLM's answer later |
-| `hash` | `[EMAIL:5fd2c1a07b]` | you need to see that two rows are the same person |
+| `hash` | `[EMAIL:7788e4dc53]` | you need to see that two rows are the same person |
 | `fake` | `user7541@example.com` | the text must still look natural |
 
 `hash` and `fake` use a salt (`--salt` or the `PII_SALT` variable). Without a secret salt, a phone number can be guessed from its hash by trying all numbers, so set one.
@@ -79,7 +79,7 @@ The checksums matter: a random 16 digit order number is not reported as a card.
 
 ## How good is it
 
-`python evaluation/evaluate.py` runs it on 50 hand written lines, 31 items to find and 20 lines with nothing in them:
+`python evaluation/evaluate.py` runs it on 44 hand written lines: 31 items to find, and 20 lines with nothing in them:
 
 ```
 kind       precision  recall  count
